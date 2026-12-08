@@ -1,0 +1,17 @@
+{
+    "histgbm": {
+        "learning_rate": 0.03580795422393874,
+        "max_leaf_nodes": 45,
+        "min_samples_leaf": 126,
+        "l2_regularization": 9.908006923229625
+    },
+    "xgboost": {
+        "learning_rate": 0.020049449178081928,
+        "max_depth": 8,
+        "min_child_weight": 98,
+        "subsample": 0.7740228250686201,
+        "colsample_bytree": 0.6682491131552172,
+        "reg_alpha": 6.160537672512406,
+        "reg_lambda": 2.1029298811516206
+    }
+}

@@ -1,0 +1,41 @@
+# Data specification for AirSense Beijing.
+
+timezone: Asia/Shanghai          # UTC+8, no DST; station and ERA5 timestamps are local time
+period:
+  start: "2013-03-01 00:00"
+  end: "2017-02-28 23:00"       
+raw:
+  stations_dir: raw/stations
+  file_glob: "PRSA_Data_*_20130301-20170228.csv"
+  uci_url: https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip
+interim:
+  stations_file: interim/stations.parquet
+stations:
+  - Aotizhongxin
+  - Changping
+  - Dingling
+  - Dongsi
+  - Guanyuan
+  - Gucheng
+  - Huairou
+  - Nongzhanguan
+  - Shunyi
+  - Tiantan
+  - Wanliu
+  - Wanshouxigong
+pollutants: [PM2.5, PM10, SO2, NO2, CO, O3]    
+weather: [TEMP, PRES, DEWP, RAIN, WSPM]        
+wind_direction: wd                            
+ranges:                                       
+  PM2.5: [0, 1000]
+  PM10: [0, 1000]
+  SO2: [0, 1000]
+  NO2: [0, 500]
+  CO: [0, 20000]
+  O3: [0, 1500]
+  TEMP: [-40, 50]
+  PRES: [950, 1060]
+  DEWP: [-60, 40]
+  RAIN: [0, 200]
+  WSPM: [0, 40]
+compass_points: [N, NNE, NE, ENE, E, ESE, SE, SSE, S, SSW, SW, WSW, W, WNW, NW, NNW]

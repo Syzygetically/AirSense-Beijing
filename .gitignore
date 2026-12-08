@@ -1,0 +1,10 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Preprocessing_new/forecast_df.csv
+Preprocessing_new/test_predictions_stack.csv
+Preprocessing_new/master_weather_wind_filled.csv
+Preprocessing_new/master_features_base.csv

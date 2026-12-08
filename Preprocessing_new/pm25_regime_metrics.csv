@@ -1,0 +1,3 @@
+regime,MAE,RMSE,Mean_True_PM25,N_Valid
+Autumn Transition (Sep-Nov),26.5,38.89,79.21,604694
+Winter Heating Haze (Dec-Feb),36.2,61.3,105.21,613368

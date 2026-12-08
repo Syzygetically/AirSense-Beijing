@@ -1,0 +1,35 @@
+data/raw/*
+!data/raw/CHECKSUMS
+data/processed/
+*.parquet
+!data/interim/stations.parquet
+*.csv
+!data/external/*.csv
+# artefacts of the preliminary analysis that never belong in the repo
+map
+cache/
+beijing_from_file.png
+Preprocessing/
+Station_data/
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+# secrets and local config
+.env
+# editors / os
+.DS_Store
+.vscode/
+.idea/
+# frontend
+web/node_modules/
+web/dist/

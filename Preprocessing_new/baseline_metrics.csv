@@ -1,0 +1,14 @@
+Model,Pollutant,MAE,RMSE,N_Valid
+1. Persistence (y_t),PM2.5,50.77,84.03,1213222
+2. Historical Climatology,PM2.5,71.73,96.5,1218062
+1. Persistence (y_t),PM10,60.87,97.09,1219115
+2. Historical Climatology,PM10,77.32,105.79,1223294
+1. Persistence (y_t),SO2,7.55,14.17,1214938
+2. Historical Climatology,SO2,13.23,17.35,1219562
+1. Persistence (y_t),NO2,25.88,35.63,1209510
+2. Historical Climatology,NO2,27.84,35.66,1214684
+1. Persistence (y_t),CO,771.39,1252.66,1207443
+2. Historical Climatology,CO,995.77,1427.41,1212230
+1. Persistence (y_t),O3,24.61,38.72,1202663
+2. Historical Climatology,O3,21.58,28.25,1206712
+3. Simple Weather Ridge,PM2.5,44.51,67.17,1218062

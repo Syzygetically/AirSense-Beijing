@@ -1,0 +1,24 @@
+# Hourly ("realtime") report: PM2.5 and PM10 use the 24-h breakpoints
+# applied to the 1-h value; SO2, NO2, CO and O3 use their 1-h columns.
+# Daily report: 24-h averages (O3: max 8-h).
+iaqi_levels: [0, 50, 100, 150, 200, 300, 400, 500]
+breakpoints:
+  PM2.5_24h: {unit: ug/m3, values: [0, 35, 60, 115, 150, 250, 350, 500]}
+  PM10_24h:  {unit: ug/m3, values: [0, 50, 120, 250, 350, 420, 500, 600]}
+  SO2_24h:   {unit: ug/m3, values: [0, 50, 150, 475, 800, 1600, 2100, 2620]}
+  SO2_1h:    {unit: ug/m3, values: [0, 150, 500, 650, 800], above_max_iaqi: 200}
+  NO2_24h:   {unit: ug/m3, values: [0, 40, 80, 180, 280, 565, 750, 940]}
+  NO2_1h:    {unit: ug/m3, values: [0, 100, 200, 700, 1200, 2340, 3090, 3840]}
+  CO_24h:    {unit: mg/m3, values: [0, 2, 4, 14, 24, 36, 48, 60]}
+  CO_1h:     {unit: mg/m3, values: [0, 5, 10, 35, 60, 90, 120, 150]}
+  O3_8h:     {unit: ug/m3, values: [0, 100, 160, 215, 265, 800], above_max_iaqi: 300}
+  O3_1h:     {unit: ug/m3, values: [0, 160, 200, 300, 400, 800, 1000, 1200]}
+realtime: {PM2.5: PM2.5_24h, PM10: PM10_24h, SO2: SO2_1h, NO2: NO2_1h, CO: CO_1h, O3: O3_1h}
+daily:    {PM2.5: PM2.5_24h, PM10: PM10_24h, SO2: SO2_24h, NO2: NO2_24h, CO: CO_24h, O3: O3_8h}
+categories:
+  - {max: 50,  level: 1, zh: 优,     en: Excellent}
+  - {max: 100, level: 2, zh: 良,     en: Good}
+  - {max: 150, level: 3, zh: 轻度污染, en: Lightly polluted}
+  - {max: 200, level: 4, zh: 中度污染, en: Moderately polluted}
+  - {max: 300, level: 5, zh: 重度污染, en: Heavily polluted}
+  - {max: 500, level: 6, zh: 严重污染, en: Severely polluted}

@@ -1,0 +1,98 @@
+[
+ {
+  "station": "Aotizhongxin",
+  "name_zh": "奥体中心",
+  "lat": 39.982,
+  "lon": 116.397,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Changping",
+  "name_zh": "昌平镇",
+  "lat": 40.217,
+  "lon": 116.23,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Dingling",
+  "name_zh": "定陵",
+  "lat": 40.3002,
+  "lon": 116.2325,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Dongsi",
+  "name_zh": "东四",
+  "lat": 39.9386,
+  "lon": 116.435,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Guanyuan",
+  "name_zh": "官园",
+  "lat": 39.9374,
+  "lon": 116.3694,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Gucheng",
+  "name_zh": "古城",
+  "lat": 39.9135,
+  "lon": 116.1956,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Huairou",
+  "name_zh": "怀柔镇",
+  "lat": 40.3084,
+  "lon": 116.647,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Nongzhanguan",
+  "name_zh": "农展馆",
+  "lat": 39.947,
+  "lon": 116.4703,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Shunyi",
+  "name_zh": "顺义新城",
+  "lat": 40.177,
+  "lon": 116.6643,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Tiantan",
+  "name_zh": "天坛",
+  "lat": 39.888,
+  "lon": 116.4173,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Wanliu",
+  "name_zh": "万柳",
+  "lat": 39.987,
+  "lon": 116.287,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ },
+ {
+  "station": "Wanshouxigong",
+  "name_zh": "万寿西宫",
+  "lat": 39.91,
+  "lon": 116.36,
+  "source": "preliminary notebook (unverified)",
+  "verified": false
+ }
+]

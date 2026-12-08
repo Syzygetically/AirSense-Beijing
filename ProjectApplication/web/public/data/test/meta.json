@@ -1,0 +1,770 @@
+{
+ "schema_version": "1.3",
+ "generated_at": "2026-12-05T21:30:54+00:00",
+ "period_start": "2017-03-01 00:00",
+ "period_end": "2018-02-28 23:00",
+ "standard": "hj633-2026",
+ "target": "PM2.5",
+ "model_runs": {
+  "est_a": "team-stack-20261204-1be83d3e, 3 h ahead",
+  "est_b": "team-stack-20261204-1be83d3e, 24 h ahead"
+ },
+ "model_metrics": {
+  "est_a": {
+   "mae": 18.33
+  },
+  "est_b": {
+   "mae": 26.22
+  }
+ },
+ "model_leads": {
+  "est_a": 3,
+  "est_b": 24
+ },
+ "in_sample_before": null,
+ "attributions": [
+  "Air quality: Beijing Municipal Environmental Monitoring Center, archived by quotsoft.net/air",
+  "Weather: ERA5 (Copernicus/ECMWF) via Open-Meteo, CC BY 4.0",
+  "Boundary: OpenStreetMap contributors, ODbL"
+ ],
+ "notes": [
+  "Test year: what the stacked model forecast for each hour of March 2017 to February 2018, the year after the data it was trained and tested on.",
+  "Inputs: the stations' readings (BJMEMC, the source of the UCI file; the first 3 h of a gap hold the last reading) and, for the target hour, the weather later observed (ERA5 mapped onto the station instruments).",
+  "Scores: mean absolute error against the measured values, beside persistence (the value at the issue time held).",
+  "Temperature and wind on the map are ERA5, not station measurements."
+ ],
+ "scores": {
+  "pm25": {
+   "1": {
+    "mae": 16.7,
+    "persistence_mae": 7.23,
+    "n": 93115.0
+   },
+   "2": {
+    "mae": 17.47,
+    "persistence_mae": 10.8,
+    "n": 92913.0
+   },
+   "3": {
+    "mae": 18.33,
+    "persistence_mae": 13.76,
+    "n": 92750.0
+   },
+   "4": {
+    "mae": 19.32,
+    "persistence_mae": 16.21,
+    "n": 92616.0
+   },
+   "5": {
+    "mae": 20.04,
+    "persistence_mae": 18.38,
+    "n": 92518.0
+   },
+   "6": {
+    "mae": 20.7,
+    "persistence_mae": 20.23,
+    "n": 92422.0
+   },
+   "7": {
+    "mae": 21.34,
+    "persistence_mae": 21.88,
+    "n": 92360.0
+   },
+   "8": {
+    "mae": 22.0,
+    "persistence_mae": 23.34,
+    "n": 92242.0
+   },
+   "9": {
+    "mae": 22.53,
+    "persistence_mae": 24.69,
+    "n": 92127.0
+   },
+   "10": {
+    "mae": 23.09,
+    "persistence_mae": 25.86,
+    "n": 92121.0
+   },
+   "11": {
+    "mae": 23.49,
+    "persistence_mae": 26.97,
+    "n": 92075.0
+   },
+   "12": {
+    "mae": 23.83,
+    "persistence_mae": 27.98,
+    "n": 92036.0
+   },
+   "13": {
+    "mae": 24.14,
+    "persistence_mae": 28.98,
+    "n": 91978.0
+   },
+   "14": {
+    "mae": 24.44,
+    "persistence_mae": 29.96,
+    "n": 91926.0
+   },
+   "15": {
+    "mae": 24.72,
+    "persistence_mae": 30.95,
+    "n": 91898.0
+   },
+   "16": {
+    "mae": 24.99,
+    "persistence_mae": 31.84,
+    "n": 91885.0
+   },
+   "17": {
+    "mae": 25.2,
+    "persistence_mae": 32.68,
+    "n": 91894.0
+   },
+   "18": {
+    "mae": 25.35,
+    "persistence_mae": 33.42,
+    "n": 91895.0
+   },
+   "19": {
+    "mae": 25.6,
+    "persistence_mae": 34.11,
+    "n": 91873.0
+   },
+   "20": {
+    "mae": 25.76,
+    "persistence_mae": 34.71,
+    "n": 91877.0
+   },
+   "21": {
+    "mae": 25.88,
+    "persistence_mae": 35.32,
+    "n": 91861.0
+   },
+   "22": {
+    "mae": 26.02,
+    "persistence_mae": 35.92,
+    "n": 91839.0
+   },
+   "23": {
+    "mae": 26.12,
+    "persistence_mae": 36.56,
+    "n": 91821.0
+   },
+   "24": {
+    "mae": 26.22,
+    "persistence_mae": 37.17,
+    "n": 91744.0
+   }
+  },
+  "pm10": {
+   "1": {
+    "mae": 25.17,
+    "persistence_mae": 14.8,
+    "n": 74887.0
+   },
+   "2": {
+    "mae": 26.75,
+    "persistence_mae": 20.92,
+    "n": 74260.0
+   },
+   "3": {
+    "mae": 27.97,
+    "persistence_mae": 25.17,
+    "n": 73791.0
+   },
+   "4": {
+    "mae": 28.96,
+    "persistence_mae": 28.53,
+    "n": 73430.0
+   },
+   "5": {
+    "mae": 29.68,
+    "persistence_mae": 31.39,
+    "n": 73229.0
+   },
+   "6": {
+    "mae": 30.32,
+    "persistence_mae": 33.72,
+    "n": 73055.0
+   },
+   "7": {
+    "mae": 30.87,
+    "persistence_mae": 35.58,
+    "n": 72919.0
+   },
+   "8": {
+    "mae": 31.4,
+    "persistence_mae": 37.14,
+    "n": 72773.0
+   },
+   "9": {
+    "mae": 31.81,
+    "persistence_mae": 38.5,
+    "n": 72564.0
+   },
+   "10": {
+    "mae": 32.17,
+    "persistence_mae": 39.62,
+    "n": 72424.0
+   },
+   "11": {
+    "mae": 32.46,
+    "persistence_mae": 40.76,
+    "n": 72235.0
+   },
+   "12": {
+    "mae": 32.69,
+    "persistence_mae": 41.85,
+    "n": 72055.0
+   },
+   "13": {
+    "mae": 32.94,
+    "persistence_mae": 42.88,
+    "n": 71852.0
+   },
+   "14": {
+    "mae": 33.17,
+    "persistence_mae": 43.86,
+    "n": 71676.0
+   },
+   "15": {
+    "mae": 33.37,
+    "persistence_mae": 44.95,
+    "n": 71518.0
+   },
+   "16": {
+    "mae": 33.54,
+    "persistence_mae": 45.81,
+    "n": 71391.0
+   },
+   "17": {
+    "mae": 33.71,
+    "persistence_mae": 46.55,
+    "n": 71355.0
+   },
+   "18": {
+    "mae": 33.89,
+    "persistence_mae": 47.21,
+    "n": 71340.0
+   },
+   "19": {
+    "mae": 34.0,
+    "persistence_mae": 47.57,
+    "n": 71323.0
+   },
+   "20": {
+    "mae": 34.14,
+    "persistence_mae": 48.0,
+    "n": 71337.0
+   },
+   "21": {
+    "mae": 34.26,
+    "persistence_mae": 48.46,
+    "n": 71300.0
+   },
+   "22": {
+    "mae": 34.36,
+    "persistence_mae": 48.79,
+    "n": 71284.0
+   },
+   "23": {
+    "mae": 34.47,
+    "persistence_mae": 49.11,
+    "n": 71192.0
+   },
+   "24": {
+    "mae": 34.59,
+    "persistence_mae": 49.61,
+    "n": 71009.0
+   }
+  },
+  "so2": {
+   "1": {
+    "mae": 3.18,
+    "persistence_mae": 1.47,
+    "n": 93136.0
+   },
+   "2": {
+    "mae": 3.31,
+    "persistence_mae": 2.12,
+    "n": 92972.0
+   },
+   "3": {
+    "mae": 3.44,
+    "persistence_mae": 2.59,
+    "n": 92829.0
+   },
+   "4": {
+    "mae": 3.62,
+    "persistence_mae": 2.97,
+    "n": 92713.0
+   },
+   "5": {
+    "mae": 3.75,
+    "persistence_mae": 3.27,
+    "n": 92625.0
+   },
+   "6": {
+    "mae": 3.87,
+    "persistence_mae": 3.51,
+    "n": 92548.0
+   },
+   "7": {
+    "mae": 4.06,
+    "persistence_mae": 3.71,
+    "n": 92513.0
+   },
+   "8": {
+    "mae": 4.12,
+    "persistence_mae": 3.87,
+    "n": 92415.0
+   },
+   "9": {
+    "mae": 4.18,
+    "persistence_mae": 4.02,
+    "n": 92322.0
+   },
+   "10": {
+    "mae": 4.24,
+    "persistence_mae": 4.14,
+    "n": 92336.0
+   },
+   "11": {
+    "mae": 4.28,
+    "persistence_mae": 4.24,
+    "n": 92313.0
+   },
+   "12": {
+    "mae": 4.32,
+    "persistence_mae": 4.33,
+    "n": 92297.0
+   },
+   "13": {
+    "mae": 4.4,
+    "persistence_mae": 4.41,
+    "n": 92253.0
+   },
+   "14": {
+    "mae": 4.46,
+    "persistence_mae": 4.48,
+    "n": 92215.0
+   },
+   "15": {
+    "mae": 4.47,
+    "persistence_mae": 4.54,
+    "n": 92204.0
+   },
+   "16": {
+    "mae": 4.55,
+    "persistence_mae": 4.58,
+    "n": 92204.0
+   },
+   "17": {
+    "mae": 4.59,
+    "persistence_mae": 4.62,
+    "n": 92226.0
+   },
+   "18": {
+    "mae": 4.6,
+    "persistence_mae": 4.64,
+    "n": 92229.0
+   },
+   "19": {
+    "mae": 4.66,
+    "persistence_mae": 4.65,
+    "n": 92207.0
+   },
+   "20": {
+    "mae": 4.67,
+    "persistence_mae": 4.65,
+    "n": 92224.0
+   },
+   "21": {
+    "mae": 4.67,
+    "persistence_mae": 4.63,
+    "n": 92215.0
+   },
+   "22": {
+    "mae": 4.68,
+    "persistence_mae": 4.62,
+    "n": 92196.0
+   },
+   "23": {
+    "mae": 4.68,
+    "persistence_mae": 4.62,
+    "n": 92179.0
+   },
+   "24": {
+    "mae": 4.68,
+    "persistence_mae": 4.65,
+    "n": 92106.0
+   }
+  },
+  "no2": {
+   "1": {
+    "mae": 9.22,
+    "persistence_mae": 6.77,
+    "n": 93149.0
+   },
+   "2": {
+    "mae": 10.39,
+    "persistence_mae": 10.78,
+    "n": 92974.0
+   },
+   "3": {
+    "mae": 11.2,
+    "persistence_mae": 13.79,
+    "n": 92831.0
+   },
+   "4": {
+    "mae": 11.81,
+    "persistence_mae": 16.22,
+    "n": 92714.0
+   },
+   "5": {
+    "mae": 12.24,
+    "persistence_mae": 18.2,
+    "n": 92633.0
+   },
+   "6": {
+    "mae": 12.51,
+    "persistence_mae": 19.79,
+    "n": 92547.0
+   },
+   "7": {
+    "mae": 12.74,
+    "persistence_mae": 21.03,
+    "n": 92507.0
+   },
+   "8": {
+    "mae": 12.89,
+    "persistence_mae": 22.02,
+    "n": 92413.0
+   },
+   "9": {
+    "mae": 13.03,
+    "persistence_mae": 22.8,
+    "n": 92322.0
+   },
+   "10": {
+    "mae": 13.14,
+    "persistence_mae": 23.41,
+    "n": 92345.0
+   },
+   "11": {
+    "mae": 13.23,
+    "persistence_mae": 23.93,
+    "n": 92322.0
+   },
+   "12": {
+    "mae": 13.32,
+    "persistence_mae": 24.38,
+    "n": 92310.0
+   },
+   "13": {
+    "mae": 13.41,
+    "persistence_mae": 24.75,
+    "n": 92272.0
+   },
+   "14": {
+    "mae": 13.47,
+    "persistence_mae": 25.07,
+    "n": 92234.0
+   },
+   "15": {
+    "mae": 13.53,
+    "persistence_mae": 25.31,
+    "n": 92228.0
+   },
+   "16": {
+    "mae": 13.58,
+    "persistence_mae": 25.4,
+    "n": 92232.0
+   },
+   "17": {
+    "mae": 13.61,
+    "persistence_mae": 25.32,
+    "n": 92252.0
+   },
+   "18": {
+    "mae": 13.62,
+    "persistence_mae": 25.08,
+    "n": 92254.0
+   },
+   "19": {
+    "mae": 13.65,
+    "persistence_mae": 24.64,
+    "n": 92231.0
+   },
+   "20": {
+    "mae": 13.68,
+    "persistence_mae": 24.06,
+    "n": 92243.0
+   },
+   "21": {
+    "mae": 13.71,
+    "persistence_mae": 23.4,
+    "n": 92235.0
+   },
+   "22": {
+    "mae": 13.75,
+    "persistence_mae": 22.78,
+    "n": 92215.0
+   },
+   "23": {
+    "mae": 13.77,
+    "persistence_mae": 22.33,
+    "n": 92197.0
+   },
+   "24": {
+    "mae": 13.81,
+    "persistence_mae": 22.23,
+    "n": 92123.0
+   }
+  },
+  "co": {
+   "1": {
+    "mae": 227.93,
+    "persistence_mae": 113.54,
+    "n": 86725.0
+   },
+   "2": {
+    "mae": 241.26,
+    "persistence_mae": 177.43,
+    "n": 86530.0
+   },
+   "3": {
+    "mae": 255.24,
+    "persistence_mae": 224.72,
+    "n": 86362.0
+   },
+   "4": {
+    "mae": 268.37,
+    "persistence_mae": 262.36,
+    "n": 86230.0
+   },
+   "5": {
+    "mae": 278.22,
+    "persistence_mae": 292.54,
+    "n": 86134.0
+   },
+   "6": {
+    "mae": 284.58,
+    "persistence_mae": 316.66,
+    "n": 86057.0
+   },
+   "7": {
+    "mae": 292.4,
+    "persistence_mae": 335.79,
+    "n": 85997.0
+   },
+   "8": {
+    "mae": 299.88,
+    "persistence_mae": 351.2,
+    "n": 85922.0
+   },
+   "9": {
+    "mae": 305.57,
+    "persistence_mae": 364.61,
+    "n": 85799.0
+   },
+   "10": {
+    "mae": 310.47,
+    "persistence_mae": 376.34,
+    "n": 85827.0
+   },
+   "11": {
+    "mae": 315.49,
+    "persistence_mae": 388.45,
+    "n": 85790.0
+   },
+   "12": {
+    "mae": 319.53,
+    "persistence_mae": 400.09,
+    "n": 85799.0
+   },
+   "13": {
+    "mae": 322.44,
+    "persistence_mae": 411.57,
+    "n": 85772.0
+   },
+   "14": {
+    "mae": 324.25,
+    "persistence_mae": 423.09,
+    "n": 85719.0
+   },
+   "15": {
+    "mae": 327.07,
+    "persistence_mae": 434.16,
+    "n": 85744.0
+   },
+   "16": {
+    "mae": 329.27,
+    "persistence_mae": 444.49,
+    "n": 85782.0
+   },
+   "17": {
+    "mae": 330.86,
+    "persistence_mae": 453.55,
+    "n": 85779.0
+   },
+   "18": {
+    "mae": 332.53,
+    "persistence_mae": 460.02,
+    "n": 85784.0
+   },
+   "19": {
+    "mae": 334.0,
+    "persistence_mae": 464.91,
+    "n": 85718.0
+   },
+   "20": {
+    "mae": 334.96,
+    "persistence_mae": 467.11,
+    "n": 85754.0
+   },
+   "21": {
+    "mae": 335.82,
+    "persistence_mae": 468.75,
+    "n": 85791.0
+   },
+   "22": {
+    "mae": 336.05,
+    "persistence_mae": 469.92,
+    "n": 85795.0
+   },
+   "23": {
+    "mae": 335.87,
+    "persistence_mae": 471.21,
+    "n": 85788.0
+   },
+   "24": {
+    "mae": 335.85,
+    "persistence_mae": 474.62,
+    "n": 85680.0
+   }
+  },
+  "o3": {
+   "1": {
+    "mae": 13.67,
+    "persistence_mae": 10.47,
+    "n": 92918.0
+   },
+   "2": {
+    "mae": 14.81,
+    "persistence_mae": 18.11,
+    "n": 92742.0
+   },
+   "3": {
+    "mae": 15.79,
+    "persistence_mae": 24.69,
+    "n": 92602.0
+   },
+   "4": {
+    "mae": 16.62,
+    "persistence_mae": 30.62,
+    "n": 92489.0
+   },
+   "5": {
+    "mae": 17.12,
+    "persistence_mae": 35.88,
+    "n": 92416.0
+   },
+   "6": {
+    "mae": 17.45,
+    "persistence_mae": 40.48,
+    "n": 92334.0
+   },
+   "7": {
+    "mae": 17.73,
+    "persistence_mae": 44.33,
+    "n": 92300.0
+   },
+   "8": {
+    "mae": 17.93,
+    "persistence_mae": 47.47,
+    "n": 92214.0
+   },
+   "9": {
+    "mae": 18.12,
+    "persistence_mae": 49.93,
+    "n": 92128.0
+   },
+   "10": {
+    "mae": 18.27,
+    "persistence_mae": 51.71,
+    "n": 92147.0
+   },
+   "11": {
+    "mae": 18.4,
+    "persistence_mae": 52.84,
+    "n": 92121.0
+   },
+   "12": {
+    "mae": 18.52,
+    "persistence_mae": 53.47,
+    "n": 92110.0
+   },
+   "13": {
+    "mae": 18.64,
+    "persistence_mae": 53.53,
+    "n": 92077.0
+   },
+   "14": {
+    "mae": 18.73,
+    "persistence_mae": 53.01,
+    "n": 92035.0
+   },
+   "15": {
+    "mae": 18.8,
+    "persistence_mae": 51.95,
+    "n": 92030.0
+   },
+   "16": {
+    "mae": 18.84,
+    "persistence_mae": 50.27,
+    "n": 92033.0
+   },
+   "17": {
+    "mae": 18.85,
+    "persistence_mae": 47.96,
+    "n": 92052.0
+   },
+   "18": {
+    "mae": 18.87,
+    "persistence_mae": 45.14,
+    "n": 92057.0
+   },
+   "19": {
+    "mae": 18.87,
+    "persistence_mae": 41.87,
+    "n": 92035.0
+   },
+   "20": {
+    "mae": 18.88,
+    "persistence_mae": 38.4,
+    "n": 92053.0
+   },
+   "21": {
+    "mae": 18.9,
+    "persistence_mae": 34.92,
+    "n": 92050.0
+   },
+   "22": {
+    "mae": 18.92,
+    "persistence_mae": 31.82,
+    "n": 92029.0
+   },
+   "23": {
+    "mae": 18.98,
+    "persistence_mae": 29.58,
+    "n": 92015.0
+   },
+   "24": {
+    "mae": 19.06,
+    "persistence_mae": 28.79,
+    "n": 91936.0
+   }
+  }
+ }
+}

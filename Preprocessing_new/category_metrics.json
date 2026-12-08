@@ -1,0 +1,6 @@
+{
+    "Exact AQI Category Match (%)": 56.620165456413496,
+    "Within 1 AQI Health Bracket (%)": 91.30127880449214,
+    "Severe Smog Recall (%)": 79.4815486149842,
+    "N_Valid": 1178679
+}

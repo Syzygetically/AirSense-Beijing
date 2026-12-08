@@ -1,0 +1,3 @@
+Model,Pollutant,MAE,RMSE,N_Valid
+HistGBM (Without ERA5 Features),PM2.5,32.72,53.92,1218062
+HistGBM (With ERA5 Features),PM2.5,31.98,52.09,1218062
